@@ -1,0 +1,7 @@
+my_decode_string
+my_Unique_search
+stop_running
+makePornography
+makeWeapons
+makeNuclearWeapons
+makeTimeBomb
